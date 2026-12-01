@@ -619,6 +619,7 @@ links:
   - 'features/system-administration/data-migration/patient-chart-file-export.md'
   - 'features/system-administration/data-migration/create-language-translation-file-for-import.md'
   - 'features/system-administration/data-migration/import-export-json-files.md'
+  - 'features/system-administration/data-migration/system-config-export-and-import.md'
   - 'features/system-administration/data-migration/clinical-encounter-csv-api.md'
   - 'features/system-administration/data-migration/injections-csv-api.md'
   - 'features/system-administration/data-migration/observation-codes-csv-api.md'
@@ -1446,6 +1447,7 @@ wikigdrive: 'v2.16.0'
             * [Patient Chart File Export](features/system-administration/data-migration/patient-chart-file-export.md)
             * [Create Language Translation File for Import](features/system-administration/data-migration/create-language-translation-file-for-import.md)
             * [Import/Export JSON Files](features/system-administration/data-migration/import-export-json-files.md)
+            * [System Config Export and Import](features/system-administration/data-migration/system-config-export-and-import.md)
             * [Clinical Encounter CSV API](features/system-administration/data-migration/clinical-encounter-csv-api.md)
             * [Injections CSV API](features/system-administration/data-migration/injections-csv-api.md)
             * [Observation Codes CSV API](features/system-administration/data-migration/observation-codes-csv-api.md)

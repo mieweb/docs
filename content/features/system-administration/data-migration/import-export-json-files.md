@@ -9,7 +9,11 @@ links: []
 source: 'https://drive.google.com/open?id=13Oulcj0nZoB3rk_Fc-Fd4FxrUr5Di_UXZM45NP3tde4'
 wikigdrive: 'v2.16.0'
 ---
-The {{% system-name %}} system allows users to create, import, and export JSON files from one database to another. Users with the appropriate permissions can create JSON files from the system, using the **System Configuration** tab of the Control Panel. This allows administrators to easily review, approve, and export a JSON file from one {{% system-name %}} system (e.g., DEV, QA, etc.) and easily import into another  {{% system-name %}} system (e.g, PROD), avoiding duplicative work and ensuring consistency. For example, if a client needs several document types created (e.g., 2 Forms, 2 Word templates, 1 Consent doctype, and 1 HIPAA doctype) for an interface, these documents can be created and tested in a Development or QA environment and then easily migrated into a Production database using the JSON export/import tool, also known as the *System Configurator*.
+{{% info %}}
+This page describes the legacy System Configuration tool, now listed as **Control Panel > System > System Configuration (Legacy)**. The newer **System Config Export** and **System Config Import** pages compare every item before importing it. See [System Config Export and Import](./system-config-export-and-import.md).
+{{% /info %}}
+
+The {{% system-name %}} system allows users to create, import, and export JSON files from one database to another. Users with the appropriate permissions can create JSON files from the system, using the **System Configuration (Legacy)** tab of the Control Panel. This allows administrators to easily review, approve, and export a JSON file from one {{% system-name %}} system (e.g., DEV, QA, etc.) and easily import into another  {{% system-name %}} system (e.g, PROD), avoiding duplicative work and ensuring consistency. For example, if a client needs several document types created (e.g., 2 Forms, 2 Word templates, 1 Consent doctype, and 1 HIPAA doctype) for an interface, these documents can be created and tested in a Development or QA environment and then easily migrated into a Production database using the JSON export/import tool, also known as the *System Configurator*.
 
 Users with proper permissions can create JSON files of the following sections/modules:
 <table>
@@ -83,7 +87,7 @@ Users with proper permissions can create JSON files of the following sections/mo
 In order to create a JSON file for export, the logged-in user must have the appropriate permissions to access and utilize the System Configuration tab of the Control Panel. Once access has been granted, the user may perform the following:
 
 1. From the export database (i.e., the database from which the JSON file is being exported), navigate to the <strong>Control Panel</strong>.
-2. Go to the <strong>System Configuration</strong> tab.
+2. Go to the <strong>System Configuration (Legacy)</strong> tab.
 
 ![](./import-export-json-files.assets/72de864bf45d16752d5c88a211c69e9b.png)
 
@@ -125,7 +129,7 @@ There can be issues if exporting and importing to different database versions. A
 {{% /warning %}}
 
 1. From the import database (i.e., the database into which the JSON file is being imported), navigate to the <strong>Control Panel</strong>.
-2. Go to the <strong>System Configuration</strong> tab.
+2. Go to the <strong>System Configuration (Legacy)</strong> tab.
 3. Click the <strong>Import</strong> link in the upper-right corner of the page.
 
     ![](./import-export-json-files.assets/aacadf762f1adf65587827014ca27b7b.png)
