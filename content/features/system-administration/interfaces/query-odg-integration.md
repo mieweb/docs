@@ -1,12 +1,11 @@
 ---
 id: '118KCb3m4jvyInhLS5YZ6H1wHpDtNEYweXH5nMzvFEgE'
 title: 'Query ODG Integration'
-date: '2026-03-04T20:46:42.968Z'
-version: 278
-lastAuthor: 'anichols'
+date: '2026-12-09T16:59:56.804Z'
+version: 337
+lastAuthor: 'janderson'
 mimeType: 'text/x-markdown'
 links:
-  - 'https://www.mcg.com/odg/'
   - 'https://www.mcg.com/odg/wp-content/uploads/sites/2/2025/09/HowToUseTheODGDurationTab.pdf'
   - '../../reports.md'
   - '../../reports/using-datavis-grids-data-tools.md'
@@ -18,12 +17,12 @@ links:
   - 'https://www.mcg.com/odg/client-resources/learning-resources/self-training-pdfs/'
   - 'https://www.odgbymcg.com/help/Disability/Content/ODG/PDFLibrary/ODG%20by%20MCG%20Best%20Practices%20FAQ.pdf'
   - 'https://mie.talentlms.com/shared/start/key:GETKMFPJ'
-  - 'https://www.youtube.com/watch?v=CWtLQfe74mE'
+  - 'https://www.youtube.com/watch?v=TlL04LYuwjE'
 source: 'https://drive.google.com/open?id=118KCb3m4jvyInhLS5YZ6H1wHpDtNEYweXH5nMzvFEgE'
 wikigdrive: 'v2.16.0'
 markup: 'pandoc'
 ---
-An integration between {{% system-name %}} and [ODG by MCG ](https://www.mcg.com/odg/)is available in the 2025-09RC.  This integration can improve patient outcomes, reduce administrative costs, and streamline workflows by aligning with industry-standard guidelines. Integration with the ODG by MCG system to access evidence-based guidelines, benchmarking tools, and predictive modeling for best practice and average or maximum days away from work, improving return-to-work (RTW) timelines, medical costs, and quality of care. This integration provides a common framework based on extensive historical claims data (over 10 million lost-time cases), which helps manage costs, reduce inappropriate medical utilization, decrease indemnity costs, and improve worker and patient outcomes.
+An integration between {{% system-name %}} and ODG by MCG is available in the 2025-09RC.  This integration can improve patient outcomes, reduce administrative costs, and streamline workflows by aligning with industry-standard guidelines. Integration with the ODG by MCG system to access evidence-based guidelines, benchmarking tools, and predictive modeling for best practice and average or maximum days away from work, improving return-to-work (RTW) timelines, medical costs, and quality of care. This integration provides a common framework based on extensive historical claims data (over 10 million lost-time cases), which helps manage costs, reduce inappropriate medical utilization, decrease indemnity costs, and improve worker and patient outcomes.
 
 Our Phase 1 ODG by MCG Application Programming Interface (API) delivers ODG content directly into your
 
@@ -203,4 +202,4 @@ For more information on utilizing reports in a DataVis format or how to utilize 
 * [ODG by MDG Self-Training PDF Training Guides](https://www.mcg.com/odg/client-resources/learning-resources/self-training-pdfs/)
 * [ODG by MDG Best Practices FAQ](https://www.odgbymcg.com/help/Disability/Content/ODG/PDFLibrary/ODG%20by%20MCG%20Best%20Practices%20FAQ.pdf)
 * LMS Course (18min) [200.G Query ODG Integration](https://mie.talentlms.com/shared/start/key:GETKMFPJ)
-* Promotional Video (3min): [YouTube Video](https://youtube.be/v/CWtLQfe74mE)
+* Promotional Video (3min): [YouTube Video](https://youtube.be/v/TlL04LYuwjE)
