@@ -1,8 +1,8 @@
 ---
 id: '118KCb3m4jvyInhLS5YZ6H1wHpDtNEYweXH5nMzvFEgE'
 title: 'Query ODG Integration'
-date: '2026-12-09T20:26:22.582Z'
-version: 357
+date: '2026-12-10T20:13:25.841Z'
+version: 369
 lastAuthor: 'janderson'
 mimeType: 'text/x-markdown'
 links:
