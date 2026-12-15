@@ -1,9 +1,9 @@
 ---
 id: '1oJi_eiW1Rz4O5aJlJjXU2dc2IKUZ-vaeUOCw5M7hnpY'
 title: 'Detailed Searching in E-Chart'
-date: '2025-01-14T14:51:05.747Z'
-version: 216
-lastAuthor: 'anichols'
+date: '2026-12-15T19:19:01.308Z'
+version: 231
+lastAuthor: 'janderson'
 mimeType: 'text/x-markdown'
 links:
   - 'https://mie.talentlms.com/shared/start/key:LTGIDNHR'
@@ -18,7 +18,7 @@ To do a more detailed search, click the Detailed link from the list of Search T
 
 The detailed search filter screen will open with various filter fields to help narrow down a search for a chart by more detail.
 
-![](./detailed-searching-in-e-chart.assets/be5328a4b81c9853b4f592f154594f91.png)
+![](./detailed-searching-in-e-chart.assets/71faa858e30fd6b4ed0e019f5c16da5d.png)
 
 {{% tip %}}
 To revert back to simple search, click the Simple search type hyperlink.
@@ -30,7 +30,7 @@ Within the Detailed search screen, there are many fields you can create a detail
 
 The percent sign (%) is a hotkey to perform a CONTAINS search, followed by the letters you wish to search. In this example, we typed %art in the name field and clicked the **Search** button.  The system resulted matching charts with names of the letters ‘art' in them.
 
-![](./detailed-searching-in-e-chart.assets/6a46b0bd7f99d2479da83dc546bfbb51.png)
+![](./detailed-searching-in-e-chart.assets/73883adc7d9367203f2bdefd4897b9aa.png)
 
 When done keying in any detailed search criteria fields, click the **Search** button to render the results or the **Clear All** button to start another search.
 
@@ -69,7 +69,7 @@ When the system setting *Show Preferred Name on Results* in Patient Search is en
 
 Detailed search looks for preferred name contents in the *first name* separated field.
 
-![](./detailed-searching-in-e-chart.assets/3a3f322330f86189b9b2e1500079b184.png)
+![](./detailed-searching-in-e-chart.assets/d4912be7fd4705c683888ef5178fa01b.png)
 
 ## Detailed Search DataVis Experiment
 
@@ -79,7 +79,7 @@ A new My Settings preference has been added (disabled by default) to enable a De
 
 If enabled as your preference, when using **Detailed Search** within the Patient Search of E-Chart, the Search fields will display cosmetically different and your search output will be in a datavis format, where one can filter, sort, pivot, etc as needed.  Utilizing a datavis method for Detailed patient chart search will also allow columns to be added to the output as needed.
 
-![](./detailed-searching-in-e-chart.assets/a905eb38987a01e92ff3db54a58a0c2b.png)
+![](./detailed-searching-in-e-chart.assets/765513ffc70a6b4a37773138b94d6d65.png)
 
 ## Learning Management System
 
