@@ -1,8 +1,8 @@
 ---
 id: '118KCb3m4jvyInhLS5YZ6H1wHpDtNEYweXH5nMzvFEgE'
 title: 'Query ODG Integration'
-date: '2026-12-11T13:58:21.811Z'
-version: 391
+date: '2026-12-11T19:00:47.003Z'
+version: 403
 lastAuthor: 'janderson'
 mimeType: 'text/x-markdown'
 links:
@@ -138,8 +138,9 @@ In {{% system-name %}}, this static information is configured as the value in th
 
 An example of how the value should be configured:
 
-* u= (type in the username ODG assigned to the customer if they wish to deeplink)
-* &r= (type in the password digits ODG assigned to the customer if they wish to deeplink)
+u= (type in the username ODG assigned to the customer if they wish to deeplink)
+
+&r= (type in the password digits ODG assigned to the customer if they wish to deeplink)
 
 ![](./query-odg-integration.assets/bda8533886250cbe153c5416794f80f5.png)
 
