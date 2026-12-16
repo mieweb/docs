@@ -1,8 +1,8 @@
 ---
 id: '1s8b1SrZRNd6xpIBtG1uApNHjTaAMRQXV8cYnPgPIhwQ'
 title: 'Presenting Medications Encounter Section'
-date: '2026-08-26T15:59:55.466Z'
-version: 206
+date: '2026-12-16T14:24:48.887Z'
+version: 222
 lastAuthor: 'janderson'
 mimeType: 'text/x-markdown'
 links: []
@@ -80,9 +80,22 @@ Select this icon to add a task regarding this medication.
 ![](./presenting-medications-encounter-section.assets/c347ef7a0e85a3a6be84b0a14d4cc572.png)
  Select this icon to remove a medication from the presenting medication list. Medications must be marked as **Discontinued**, **Discontinue & Remove**, or as an **Entry Error** when removing a medication from the presenting medication list. Users may also *Show All Details* regarding the medication. If the medication was prescribed from the system, additional information regarding the original prescription will display. Beginning on RC202409, when a Presenting Medication is added in the current encounter or on another encounter on the same day it is discontinued, the medication will now visually indicate that the medication was discontinued, but still continue to display on the presenting medication list.
 
+Each option to remove a medication behaves differently:
+
+* Discontinue: the medication is discontinued and stays on the list, marked "Discontinued on <date>".
+* Discontinue & Remove: the medication is discontinued and removed from the list, unless:
+    * the discontinue date is after the encounter date (it was still active at the time of the encounter),
+    * it was already added or changed in this encounter, or
+    * it was included in an earlier encounter on the same day.
+* Entry Error: unchanged; the medication is deleted and no longer appears.
+
 ![](./presenting-medications-encounter-section.assets/95ab1a30c2dfa9dc12e3eac382751293.png)
 
 ![](./presenting-medications-encounter-section.assets/62ce739ab199f73829f3eabe162e406f.png)
+
+A Discontinued selection displays a help bubble to add additional clarity. When hovering of if the help bubble is selected, three possible messages will display: "Changed in this encounter", "Included in an earlier encounter today", or "Active at time of encounter".
+
+![](./presenting-medications-encounter-section.assets/69f7675f4f5de1d757fac238248c0b39.png)
 
 ![](./presenting-medications-encounter-section.assets/9dffcd6083676f247619db51d06f769a.png)
  Select the up/down arrow icon to reorder the presenting medication list by drop and drag.
