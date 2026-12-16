@@ -1,9 +1,9 @@
 ---
 id: '1YPGoGXS1qbrFdUO-FfDCLr0ln_li24Xw8Zdx0u53BnM'
 title: 'Adding/Editing Health Surveillance Panels'
-date: '2025-04-10T17:48:53.806Z'
-version: 125
-lastAuthor: 'anichols'
+date: '2026-12-16T16:29:46.643Z'
+version: 141
+lastAuthor: 'janderson'
 mimeType: 'text/x-markdown'
 links:
   - 'health-surveillance-panels-actions.md'
@@ -78,8 +78,8 @@ The search results will display below columns on the screen for each panel:
 * <strong>Panel:</strong> Required.  Is the unique abbreviated acronym or name of the panel and a required field. This field cannot be modified once saved. We recommend no special characters and no spaces.
 * <strong>Full Name:</strong> Required.  Is the full name/description of the panel. Is the full name/description of the panel (this is a required field). This full name will be displayed for this panel in listings and dialogs and reports.
 * <strong>Description:</strong> Free text field. Can be descriptive as needed.  Is any length of text describing what this panel is for, who is to be included in it, etc. Any helpful information to explain this panel.
-* <strong>Representative Event</strong><strong>)</strong><strong>:</strong>  Drop down options are: Procedure or Encounter. Choose the specific procedure or encounter that this panel action will create when this action item is triggered for the employee.  Typically, the choice of Procedure is selected (hence the default to it).
-    * <strong>Procedure:</strong> If the event type of <strong>Procedure</strong> is selected, then use the auto-complete field below it to search and select the specific procedure/test/order item (configured in the system) that this Panel Action procedure is to be associated with.  The Procedure will be displayed for this panel action in listings, reports, emails, due list items, etc patient/employees, clinicians and/or supervisors.
+* <strong>Representative Event:</strong>  Drop down options are: Procedure or Encounter. Choose the specific procedure or encounter that this panel action will create when this action item is triggered for the employee.  Typically, the choice of Procedure is selected (hence the default to it).
+    * <strong>Procedure:</strong> If the event type of <strong>Procedure</strong> is selected, then use the auto-complete field below it to search and select the specific procedure/test/order item (configured in the system) that this Panel Action procedure is to be associated with. The Procedure will be displayed for this panel action in listings, reports, emails, due list items, etc patient/employees, clinicians and/or supervisors.
         * If you don't see the procedure/test/order item selectable in the auto-complete field, then it wasn't added to the system and doesn't currently exist in the Orders-List Editor.
     * <strong>Encounter:</strong> If the event type of <strong>Encounter</strong> is selected (albeit rarely used), then use the drop-down field below it to select the specific encounter type that should be created and opened automatically when the HSPanel triggers as the specific panel action.
         * Selecting an encounter event type may not be applicable to a Panel Action or even desired functionality by the client. The workflow should be defined clearly if Encounter is selected.
