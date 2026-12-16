@@ -1,8 +1,8 @@
 ---
 id: '1YPGoGXS1qbrFdUO-FfDCLr0ln_li24Xw8Zdx0u53BnM'
 title: 'Adding/Editing Health Surveillance Panels'
-date: '2026-12-16T16:29:46.643Z'
-version: 141
+date: '2026-12-16T20:10:23.807Z'
+version: 146
 lastAuthor: 'janderson'
 mimeType: 'text/x-markdown'
 links:
@@ -87,7 +87,7 @@ The search results will display below columns on the screen for each panel:
 * <strong>Open Membership:</strong> Selecting this causes this panel to display on the Panel Membership Overview of a chart, whether the chart is a current member or not of that panel.
 * <strong>Restricted:</strong> Selecting this indicates managing this HSPanel's membership will be limited to specific users and/or departments. Only permitted/allowed users/ departments are the ones allowed to add employees/charts to be members of the panel and create membership rules for it.
 * <strong>Comments:</strong> These are comments for/on the main panel level. These are displayed as <em>Health Surveillance Comments</em> in a section of the Due List chart tab and in Tests/Procedures section of dynamic encounters. These comments may include instructions on the ‘panel level' that may be useful for staff to see.
-* <strong>Owner:</strong> Optional entry that notes the point of contact for managing this panel. This auto-complete field looks for any user in the system to select.  This is an optional entry field that denotes the point of contact (that has to be entered as some type of user in {{% system-name %}} ) for managing this panel.
+* <strong>Owner:</strong> Optional entry that notes the point of contact for managing this panel. This auto-complete field looks for any user in the system to select.  This is an optional entry field that denotes the point of contact (that has to be entered as some type of user in the system) for managing this panel.
 * <strong>Adjustment Range:</strong>  This field will not display unless 2 system settings are enabled for workflow needs by your MIE Deployment Consultant.  Adjust Early and Adjust Late are the names of the system settings to make this adjustment range field appear on the HSPanel configuration screen.   Adjustment Early & Late fields on the HSPanel are used for systems with forecasting and due date adjustment enabled; the default number of days early or late can be overridden here for this panel. This allows how far "early" or "late" the panel can be adjusted to to mesh up with other panels.
     * Leave blank to use the default
     * Specify a positive number of days to override the default
