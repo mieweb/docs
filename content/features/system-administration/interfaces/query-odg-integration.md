@@ -1,8 +1,8 @@
 ---
 id: '118KCb3m4jvyInhLS5YZ6H1wHpDtNEYweXH5nMzvFEgE'
 title: 'Query ODG Integration'
-date: '2026-12-16T12:51:09.786Z'
-version: 412
+date: '2026-12-16T14:02:55.512Z'
+version: 419
 lastAuthor: 'janderson'
 mimeType: 'text/x-markdown'
 links:
@@ -20,7 +20,6 @@ links:
   - 'https://www.youtube.com/watch?v=TlL04LYuwjE'
 source: 'https://drive.google.com/open?id=118KCb3m4jvyInhLS5YZ6H1wHpDtNEYweXH5nMzvFEgE'
 wikigdrive: 'v2.16.0'
-markup: 'pandoc'
 ---
 An integration between {{% system-name %}} and ODG by MCG is available in the 2025-09RC.  This integration can improve patient outcomes, reduce administrative costs, and streamline workflows by aligning with industry-standard guidelines. Integration with the ODG by MCG system to access evidence-based guidelines, benchmarking tools, and predictive modeling for best practice and average or maximum days away from work, improving return-to-work (RTW) timelines, medical costs, and quality of care. This integration provides a common framework based on extensive historical claims data (over 10 million lost-time cases), which helps manage costs, reduce inappropriate medical utilization, decrease indemnity costs, and improve worker and patient outcomes.
 
@@ -47,7 +46,7 @@ The following prerequisites are for organizations using the ODG by MCG API.
 2. You must first receive a client ID and client secret to obtain a bearer token before making a web services request from {{% system-name %}} to ODG.
 3. Authorization for each available service must be given to access ODG content.
 4. An {{% system-name %}} deployment consultant must set up the RTS (refer to systems) and an enabled system setting to initiate the ODG integration with your {{% system-name %}} system wide.
-    a.  An optional system setting to deeplink the client's EH system into the client's ODG system is available if the customer has received their deeplink u & r (username & password digits) from ODG to be able to deeplink.
+    * An optional system setting to deeplink the client's EH system into the client's ODG system is available if the customer has received their deeplink u & r (username & password digits) from ODG to be able to deeplink.
 
 ## Overview of the Calculator Portion of the Query ODG button functionality
 
