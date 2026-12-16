@@ -1,8 +1,8 @@
 ---
 id: '1s8b1SrZRNd6xpIBtG1uApNHjTaAMRQXV8cYnPgPIhwQ'
 title: 'Presenting Medications Encounter Section'
-date: '2026-12-16T14:24:48.887Z'
-version: 222
+date: '2026-12-16T16:22:34.119Z'
+version: 230
 lastAuthor: 'janderson'
 mimeType: 'text/x-markdown'
 links: []
@@ -10,10 +10,6 @@ source: 'https://drive.google.com/open?id=1s8b1SrZRNd6xpIBtG1uApNHjTaAMRQXV8cYnP
 wikigdrive: 'v2.16.0'
 ---
 The Presenting Medications encounter section is located in the Visit Encounter Subjective. The left side of the encounter displays a listing of currently known and previously entered medications. The right side of the section contains Quick Links to help the user quickly add medications to the presenting medication list.
-
-Note: Beginning RC202309 an "EXPIRED" alert will display in Red next to any expired medications in the Presenting Medications encounter section. Additionally, users will see "Expired" text in the Past Meds and Current Meds Quick Lists in the Encounter Presenting Medications, Medication Order and Smart Plan encounter sections, as well as the Prescribe Medication and Quick Prescribe in the encounter and/or Medications chart tab. Medications are automatically flagged as expired based on the duration and number of refills that were entered on the original prescription.
-
-![](./presenting-medications-encounter-section.assets/f1c3fe4bfc886869f888d5a51ff6eeed.png)
 
 ## Presenting Medications Section Header
 
@@ -99,6 +95,10 @@ A Discontinued selection displays a help bubble to add additional clarity. When 
 
 ![](./presenting-medications-encounter-section.assets/9dffcd6083676f247619db51d06f769a.png)
  Select the up/down arrow icon to reorder the presenting medication list by drop and drag.
+
+Note: Beginning RC202309 an "EXPIRED" alert will display in Red next to any expired medications in the Presenting Medications encounter section. Additionally, users will see "Expired" text in the Past Meds and Current Meds Quick Lists in the Encounter Presenting Medications, Medication Order and Smart Plan encounter sections, as well as the Prescribe Medication and Quick Prescribe in the encounter and/or Medications chart tab. Medications are automatically flagged as expired based on the duration and number of refills that were entered on the original prescription.
+
+![](./presenting-medications-encounter-section.assets/f1c3fe4bfc886869f888d5a51ff6eeed.png)
 
 ## Medication Reconciliation
 
