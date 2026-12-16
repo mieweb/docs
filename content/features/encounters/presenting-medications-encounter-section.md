@@ -2,7 +2,7 @@
 id: '1s8b1SrZRNd6xpIBtG1uApNHjTaAMRQXV8cYnPgPIhwQ'
 title: 'Presenting Medications Encounter Section'
 date: '2026-12-16T16:22:34.119Z'
-version: 230
+version: 234
 lastAuthor: 'janderson'
 mimeType: 'text/x-markdown'
 links: []
