@@ -1,8 +1,8 @@
 ---
 id: '118KCb3m4jvyInhLS5YZ6H1wHpDtNEYweXH5nMzvFEgE'
 title: 'Query ODG Integration'
-date: '2026-12-11T19:00:47.003Z'
-version: 404
+date: '2026-12-16T12:51:09.786Z'
+version: 412
 lastAuthor: 'janderson'
 mimeType: 'text/x-markdown'
 links:
@@ -30,7 +30,7 @@ Our Phase 1 ODG by MCG Application Programming Interface (API) delivers ODG cont
 
 * <strong>Calculator:</strong> Forecasts and benchmarks return-to-work (RTW) durations and costs at the claim level while scoring claims for risk assessments.
 
-While the separate *Open ODG* button takes you into ODG's own website application to offer additional functionality in a separate window tab:
+While the separate *Open ODG* button takes you into ODG's own website application to offer additional  functionality in a separate window tab:
 
 * <strong>Treatment Analyzer on Outcomes (TAO) | UR Advisor:</strong> Correlates medical interventions to outcomes and determines risk. The UR Adviser provides auto-adjudication of utilization (UR) and bill review operations, focusing resources only on those referrals facilitating early access to quality care.
 * <strong>Fee Schedule:</strong> Retrieves the procedure code-specific medical fees listed by the state where treatment was obtained and billed. Fees can be filtered down to the region (by zip code), modifier, type of service, and place of service levels.
