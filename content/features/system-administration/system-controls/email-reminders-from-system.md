@@ -1,9 +1,9 @@
 ---
 id: '1i7YoarhqQRnve4N65SpJkHJR9raGN_EMCMfzShpUyUw'
 title: 'Email Reminders from System'
-date: '2026-08-10T13:34:34.365Z'
-version: 497
-lastAuthor: 'smendez'
+date: '2026-12-16T17:01:23.120Z'
+version: 516
+lastAuthor: 'janderson'
 mimeType: 'text/x-markdown'
 links:
   - 'enabled-and-disabled-scheduled-jobs.md'
@@ -32,7 +32,7 @@ For more information, visit [Enabled & Disabled Scheduled Jobs](enabled-and-disa
 
 Sending Emails to patient charts are available in many functions and screens within {{% system-name %}}. An Email link can be found in the Quick Links portlet in the patient chart or from the lightning bolt. This email link will show regardless if the patient chart has an email address captured in their demographics or not.
 
-![](./email-reminders-from-system.assets/e738a48eb616435e71a359681aad5b23.png)
+![](./email-reminders-from-system.assets/85135fd8838cb7c8c62db3339a48c962.png)
 
 ## Email Patient Pop-up Window From Patient Chart
 
@@ -50,13 +50,9 @@ Comment Only layout is available when system setting *Offer Comment Only Email T
 
 ![](./email-reminders-from-system.assets/cc16a03262f8ada9792f7db14a790683.png)
 
-This is what the Comments Only email template looks like when it sends to the patient:
-
-![](./email-reminders-from-system.assets/a176ac08703de3af18fa092e48d9e67a.png)
-
 MIE can program any other email layout (template) you wish that include pre-templated text in the email to be sent. Other customized email layouts (templates) can be programmed here as a choice in the drop-down.
 
-![](./email-reminders-from-system.assets/f5abdbc5512b2a7f143153af97dae208.png)
+![](./email-reminders-from-system.assets/0b469d25b942baa5ded4c1b1c11f60a7.png)
 
 ### Additional Fields - Email Patient
 
@@ -144,10 +140,6 @@ Your MIE Deployment Consultant can remove the ‘Default' layout from this templ
 
 The email template of *Default* means the email (regarding an appointment) will only include the subject, comments, and some pre-templated text information regarding the appointment. This includes the **appointment date, appointment time, appointment location,** doesn't have any other text in the email except what you will fill out for the Subject, and Comments. That is all that will send in an email to the patient.
 
-This is what a Default email template looks like when it sends to the patient:
-
-![](./email-reminders-from-system.assets/95d789dc0fdd28a2ca0d2c248d0643fc.png)
-
 MIE can program any other email layout (template) you wish that include pre-templated text in the email to be sent. Other customized email layouts (templates) can be programmed here as a choice in the drop-down. Please contact your MIE Deployment Consultant to have additional customized email templates added to your system.
 
 ### Additional Appointment Email Fields
@@ -158,7 +150,7 @@ Click the preview link to view a preview of the email contents that will be sent
 
 * <strong>Include Appt Invite (.ics):</strong> This is basically a meeting request stored in Outlook. It can also be used in other calendar programs like Lotus and Google calendar. It copies this appointment into the patient's calendar program if they use such calendar programs.
 * <strong>Make appt invite ‘Public':</strong> Uncheck-marked means the appointment goes on their calendar, but to anyone else that can access their calendar, the appointment is marked as <em>private</em>. If this is check-marked to make appt public, then it saves the appointment in the patient's calendar program (if they use such calendar programs) and they can see the appointment, and anyone else that can access their calendar will be able to see the appointment specifics.
-* <strong>Send Me RSVP:</strong> when emailing from the scheduler, the attached ICS (meeting request) has the option to request an RSVP. If the auto reply email setting is set up with something that has ‘noreply' in it, it will not request an RSVP. It will otherwise.
+* <strong>Send Me RSVP:</strong> when emailing from the scheduler, the attached ICS (meeting request) has the option to request an RSVP. If the auto reply email setting is set up with something that has ‘noreply' in it, it will not request an RSVP. It will be otherwise.
 * <strong>Don't Email Patient:</strong> that will leave the patient off the recipient list but still document it in their chart. This is a way to email a supervisor or  {{% system-name %}} user about an employee or patient but <strong>not</strong> have it go to the employee/patient's email inbox. They do want it to document it in the employee/patient's chart though.
 * <strong>To Email:</strong> this will email it to the other {{% system-name %}} users. This field is similar to the CC Email field except the user's end up on the "To" line in the email instead of the CC line. This is used in conjunction with the <em>Don't Email Patients</em> box.
 * <strong>Carbon Copy Email:</strong>
