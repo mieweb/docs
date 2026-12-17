@@ -1,8 +1,8 @@
 ---
 id: '1i7YoarhqQRnve4N65SpJkHJR9raGN_EMCMfzShpUyUw'
 title: 'Email Reminders from System'
-date: '2026-12-16T17:01:23.120Z'
-version: 516
+date: '2026-12-17T13:53:58.716Z'
+version: 542
 lastAuthor: 'janderson'
 mimeType: 'text/x-markdown'
 links:
@@ -18,19 +18,19 @@ wikigdrive: 'v2.16.0'
 ---
 The ability to email patients directly from the {{% system-name %}} supports timely communication, improves engagement, and helps ensure patients stay informed about their care. It enables organizations to send reminders for upcoming appointments, notifications about overdue visits or items, and other important health-related updates. This functionality helps reduce missed appointments, supports continuity of care, and strengthens overall patient outcomes.
 
-Users must have security setting of *Send Email to Patient* set to Yes in order to utilize the email functionality in {{% system-name %}}.
+Users must have security setting of *Send Email to Patient* set to Yes in order to utilize the email functionality in {{% system-name %}} .
 
 ![](./email-reminders-from-system.assets/ff620e02fde3e3dd7cebe51353e896f2.png)
 
 ## Scheduled Jobs of Automated Emails
 
-Scheduled Jobs (within the Control Panel) houses several standard automated jobs that will routinely generate and send an email based on specific criteria.  Custom automated scheduled jobs, for other types of routine email reminders needed, can also be configured for your system.
+Scheduled Jobs (within the Control Panel) houses several standard automated jobs that will routinely generate and send an email based on specific criteria. Custom automated scheduled jobs, for other types of routine email reminders needed, can also be configured for your system.
 
 For more information, visit [Enabled & Disabled Scheduled Jobs](enabled-and-disabled-scheduled-jobs.md).
 
 ## Manually Generating an Email
 
-Sending Emails to patient charts are available in many functions and screens within {{% system-name %}}. An Email link can be found in the Quick Links portlet in the patient chart or from the lightning bolt. This email link will show regardless if the patient chart has an email address captured in their demographics or not.
+Sending Emails to patient charts are available in many functions and screens within {{% system-name %}} . An Email link can be found in the Quick Links portlet in the patient chart or from the lightning bolt. This email link will show regardless if the patient chart has an email address captured in their demographics or not.
 
 ![](./email-reminders-from-system.assets/85135fd8838cb7c8c62db3339a48c962.png)
 
@@ -46,7 +46,7 @@ The email template available from the email link in the Quick Links portlet of p
 
 ![](./email-reminders-from-system.assets/42b51f033ba7bf6ccf0dec833be67079.png)
 
-Comment Only layout is available when system setting *Offer Comment Only Email Template* is enabled.  It is enabled by default. Users will see the Comments Only option in the template dropdown, allowing them to compose an email from scratch without using a predefined template. When disabled, the Comments Only template option is hidden, so users can only choose from available standard or custom email template selections.
+Comment Only layout is available when system setting *Offer Comment Only Email Template* is enabled. It is enabled by default. Users will see the Comments Only option in the template dropdown, allowing them to compose an email from scratch without using a predefined template. When disabled, the Comments Only template option is hidden, so users can only choose from available standard or custom email template selections.
 
 ![](./email-reminders-from-system.assets/cc16a03262f8ada9792f7db14a790683.png)
 
@@ -60,8 +60,8 @@ MIE can program any other email layout (template) you wish that include pre-temp
 
 * <strong>Subject:</strong> Type in the subject line for the email. Typing in a subject will also be searchable to find specific sent/stored email documents when using the Documents Report. The subject (of an email) cannot be edited (in the document properties) after the email is sent and stored as a document in {{% system-name %}} .
 * <strong>Additional Recipients:</strong> if the chart has any additional email addresses captured, they may appear here as well to send the email to.  Other users (with valid email addresses) can be included here as an additional recipient if wish.
-* <strong>Exclude employee email:</strong> By default, the email would be sent to the chart's primary email address in their demographics.  If you need to send the email regarding the chart, but not send to the employee/chart/patient this is being generated about, you can checkmark to exclude employee/patient email.  The email will still be stored within the chart.
-* <strong>Carbon Copy Email:</strong> Can type in the first or last name of a user within {{% system-name %}} and this email will be sent to the  {{% system-name %}} user also. It will auto-complete {{% system-name %}} users for you to choose from. You <em>cannot</em> free type in an email address. It has to be selected from the auto-complete of users in your system. If a user does not have an email address entered in their {{% system-name %}} username screen, their name will <em>not</em> show up here as an auto-complete choice to select. You have to select a user from the auto-complete and the user's email has to be a user that's in your system, otherwise you will get an error. (Meaning, you cannot carbon copy the email to an outside provider or someone outside your practice. Carbon Copy emailing can only be done to users within your practice boundaries). There is also a system setting <em>WebChart</em>, <em>Email</em>, <em>Include Chart Types</em> that your MIE Deployment Consultant can set the Chart Type ID# to have those charts (chart types) also available in the auto-complete of choices to email to and they don't necessarily need to be entered in as users.
+* <strong>Exclude employee email:</strong> By default, the email would be sent to the chart's primary email address in their demographics. If you need to send the email regarding the chart, but not send to the employee/chart/patient this is being generated about, you can checkmark to exclude employee/patient email. The email will still be stored within the chart.
+* <strong>Carbon Copy Email:</strong> Can type in the first or last name of a user within {{% system-name %}} and this email will be sent to the {{% system-name %}} user also. It will auto-complete {{% system-name %}} users for you to choose from. You <em>cannot</em> free type in an email address. It has to be selected from the auto-complete of users in your system. If a user does not have an email address entered in their {{% system-name %}} username screen, their name will <em>not</em> show up here as an auto-complete choice to select. You have to select a user from the auto-complete and the user's email has to be a user that's in your system, otherwise you will get an error. (Meaning, you cannot carbon copy the email to an outside provider or someone outside your practice. Carbon Copy emailing can only be done to users within your practice boundaries). There is also a system setting <em>Webchart,</em> <em>Email,</em> <em>Include</em><em></em> <em>Chart</em><em></em> <em>Types</em> that your MIE Deployment Consultant can set the Chart Type ID# to have those charts (chart types) also available in the auto-complete of choices to email to and they don't necessarily need to be entered in as users.
 * <strong>Comments:</strong> Type in any comments. These comments will appear in the email to any/all recipients.
 
 To see a preview of the email that will be sent, click the Preview button. It will open up a separate window showing you what will be sent in the email.
@@ -70,7 +70,7 @@ To see a preview of the email that will be sent, click the Preview button. It wi
 
 ### Email From Address
 
-The *From* email is set to be from the default of noreplywebchart@enterprisehealth.com Your MIE Deployment Consultant can change this system setting to reflect an email from your own practice and own server. It can only be set to one specific email address you have at your practice. It could be a specific individual's email for your practice that may get replies to emails being sent out, or it could be a group email you have within your practice (ex: helpdesk@mieweb.com) Changing the ‘from' email will affect emails generated from any module/feature in {{% system-name %}}. Examples are these email reminders and also emailing of documents from the inbound fax queue.
+The *From* email is set to be from the default of noreplywebchart@enterprisehealth.com Your MIE Deployment Consultant can change this system setting to reflect an email from your own practice and own server. It can only be set to one specific email address you have at your practice. It could be a specific individual's email for your practice that may get replies to emails being sent out, or it could be a group email you have within your practice (ex: helpdesk@mieweb.com) Changing the ‘from' email will affect emails generated from any module/feature in {{% system-name %}} . Examples are these email reminders and also emailing of documents from the inbound fax queue.
 
 ![](./email-reminders-from-system.assets/75546c1015015436623b6d96b5fc9afe.png)
 
@@ -93,7 +93,7 @@ When the Email link is selected, an Email Options window is opened on a new tab.
 * <strong>CC Supervisor: (carbon copy)</strong> You can carbon copy the patient's supervisor by checking the CC Supervisor box. The supervisor must have an existing "Supervisor User Relationship" to the employee on the demographics Contact/Relationships list to be carbon copied using this feature.  NOTE: This checkbox only displays if system setting <em>Allow CC Emails</em> is enabled.
 * <strong>Carbon Copy Email:</strong>
     * <strong>Email Template:</strong> MIE can set up different email layouts (information you want to send in mass). This is where you would select a specific email template to be sent to all the patients. Default will just show your subject & comments as typed above.
-    * <strong>Users to email:</strong> NOTE: This autocomplete CC section only displays if system setting <em>Allow CC Emails</em> is enabled. You can type in the first or last name of a user within {{% system-name %}} & this email will be sent to the {{% system-name %}} user also. If the user does not have an email address entered in their {{% system-name %}} username screen, their name will <em>not</em> show up here as an auto-complete choice to select.
+    * <strong>Users to email:</strong> NOTE: This autocomplete CC section only displays if system setting <em>Allow CC Emails</em> is enabled. You can type in the first or last name of a user within {{% system-name %}} & this email will be sent to the {{% system-name %}}  user also. If the user does not have an email address entered in their {{% system-name %}} username screen, their name will <em>not</em> show up here as an auto-complete choice to select.
 * <strong>Patients to Email:</strong> It will display the patients that have an email address entered into their demographics tab and be selected as a check-mark meaning this email will be sent to those patients that have valid email addresses entered in their demographics tab. You have to checkmark patients you wish to receive the mass email regarding appointments. Or you can use the check all or uncheck all links provided to quickly check-all to receive the email and uncheck-mark those you want to remove from the email reminder being sent. Only patients with email addresses entered in their demographics tab will appear in this list. If a patient doesn't appear on this scheduler email list, then they don't have an email address entered in their demographics tab.
 
 See other help documentation named [Scheduler Views](../../scheduling/scheduler-views.md) for specifics on how to email from the scheduler views.
@@ -151,10 +151,10 @@ Click the preview link to view a preview of the email contents that will be sent
 * <strong>Include Appt Invite (.ics):</strong> This is basically a meeting request stored in Outlook. It can also be used in other calendar programs like Lotus and Google calendar. It copies this appointment into the patient's calendar program if they use such calendar programs.
 * <strong>Make appt invite ‘Public':</strong> Uncheck-marked means the appointment goes on their calendar, but to anyone else that can access their calendar, the appointment is marked as <em>private</em>. If this is check-marked to make appt public, then it saves the appointment in the patient's calendar program (if they use such calendar programs) and they can see the appointment, and anyone else that can access their calendar will be able to see the appointment specifics.
 * <strong>Send Me RSVP:</strong> when emailing from the scheduler, the attached ICS (meeting request) has the option to request an RSVP. If the auto reply email setting is set up with something that has ‘noreply' in it, it will not request an RSVP. It will be otherwise.
-* <strong>Don't Email Patient:</strong> that will leave the patient off the recipient list but still document it in their chart. This is a way to email a supervisor or  {{% system-name %}} user about an employee or patient but <strong>not</strong> have it go to the employee/patient's email inbox. They do want it to document it in the employee/patient's chart though.
+* <strong>Don't Email Patient:</strong> that will leave the patient off the recipient list but still document it in their chart. This is a way to email a supervisor or {{% system-name %}} user about an employee or patient but <strong>not</strong> have it go to the employee/patient's email inbox. They do want it to document it in the employee/patient's chart though.
 * <strong>To Email:</strong> this will email it to the other {{% system-name %}} users. This field is similar to the CC Email field except the user's end up on the "To" line in the email instead of the CC line. This is used in conjunction with the <em>Don't Email Patients</em> box.
 * <strong>Carbon Copy Email:</strong>
-    * <strong>Users to email:</strong> NOTE: This autocomplete CC area only displays if system setting <em>Allow CC Emails</em> is enabled.  Can type in the first or last name of a user within {{% system-name %}} & this email will be sent to the {{% system-name %}} user also. It will auto-complete {{% system-name %}} users for you to choose from. You cannot free type in an email address. It has to be selected from the auto-complete of users in your system. If the user does not have an email address entered in their {{% system-name %}} username screen, their name will <em>not</em> show up here as an auto-complete choice to select.
+    * <strong>Users to email:</strong> NOTE: This autocomplete CC area only displays if system setting <em>Allow CC Emails</em> is enabled. Can type in the first or last name of a user within {{% system-name %}} & this email will be sent to the {{% system-name %}} user also. It will auto-complete {{% system-name %}} users for you to choose from. You cannot free type in an email address. It has to be selected from the auto-complete of users in your system. If the user does not have an email address entered in their {{% system-name %}} username screen, their name will <em>not</em> show up here as an auto-complete choice to select.
     * <strong>Patients to Email:</strong> Automatically lists all patients in the specific screen/feature/module you are in when you clicked Email. You have to checkmark patients you wish to receive the mass email regarding appointments. Or you can use the check all or uncheck all links provided to quickly check-all to receive the email and uncheck-mark those you want to remove from the email reminder being sent. Only patients with email addresses entered in their demographics tab will appear in this list. If a patient doesn't appear on this scheduler email list, then they don't have an email address entered in their demographics tab.
 * <strong>CC Supervisor: (carbon copy)</strong> You can carbon copy the patient's supervisor by checking the CC Supervisor box. The supervisor must have an existing "Supervisor User Relationship" to the employee on the demographics Contact/Relationships list to be carbon copied using this feature. NOTE: This checkbox only displays if system setting <em>Allow CC Emails</em> is enabled.
 
@@ -162,7 +162,7 @@ Click **Send Emails** button when those text fields are completed.
 
 It will then show a confirmation message of the emails it sent out. If a patient does not have an email entered in their *demographics* tab field, it will not show anything on this *emailed* screen for that specific patient. That patient will not be displayed in this confirmation screen.
 
-If the email address was not correct, the document would have been made, but the email would have failed to make it.  Even if the receiving email server rejected the address,  {{% system-name %}} wouldn't be notified about it.
+If the email address was not correct, the document would have been made, but the email would have failed to make it.  Even if the receiving email server rejected the address, {{% system-name %}} wouldn't be notified about it.
 
 ### Email from Appointment Report
 
@@ -250,7 +250,7 @@ Any patient extended email(s) collected will display as a **CC** email recipient
 
 ![](./email-reminders-from-system.assets/a71d898f175ef9f10500195488acb7af.png)
 
-History of the patient extended email field data is housed in the Observations chart tab of a chart.  Limiting observation search by Flowsheet *Demographic Data* will display history to that pev field configured in the Demographic Data flowsheet per chart.
+History of the patient extended email field data is housed in the Observations chart tab of a chart. Limiting observation search by Flowsheet *Demographic Data* will display history to that pev field configured in the Demographic Data flowsheet per chart.
 
 ![](./email-reminders-from-system.assets/62eadffd4bc8cc7d2c0decf354de32bb.png)
 
