@@ -1,9 +1,8 @@
 ---
 id: '1q7hhe_ityux9MD4-bbi_TVBr6tIoJMTnQd6f-DektHM'
 title: 'Security Role Settings'
-date: '2026-11-16T16:36:53.251Z'
-version: 756
-lastAuthor: 'janderson'
+date: '2026-12-22T17:18:40.803Z'
+version: 770
 mimeType: 'text/x-markdown'
 links:
   - 'https://docs.enterprisehealth.com/functions/system-administration/security/compare-security-roles/'
@@ -88,7 +87,7 @@ The Individual Security settings screen for that user will open. Select any secu
 * Use Macros: Yes allows users to use dot.macros functionality through the magic wand icon.
 * Macro Add/Edit: Yes allows users to access the macro dialog through the magic wand icon. This dialog allows creating, editing, searching, and enabling/disabling .macros system wide or to specific libraries.
 * Manage Ledger: Yes allows user access to the Ledger and transactions.
-* Manage Encounter Charges: This controls user access, view or to edit charges on an encounter. This is a specific charges section that is unique to ledgers, etc.
+* Manage Encounter Charges: This controls user access level to manage charges on encounters as well as service plan order items on P/PO charts.
 * Set Grid Defaults: Yes allows user to set default datavis perspective preferences for all other users in the system.
 * Manage IP Settings: This controls user access to edit IP settings (found in the System within Control Panel).
 * Switch Security Roles: This allows the user to dynamically switch security roles to roles they are allowed to, if their security role has ‘Add Allowed Roles' configured to it.
